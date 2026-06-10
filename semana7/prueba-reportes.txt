@@ -1,0 +1,1 @@
+Al consultar la ruta GET /reportes, el servidor muestra la lista de reportes que han sido registrados mediante la ruta POST. Cada reporte aparece con su id, tipo y descripción. La información se almacena temporalmente en memoria mientras el servidor está en ejecución.

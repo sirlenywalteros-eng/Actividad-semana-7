@@ -1,0 +1,2 @@
+Ejemplo 1: { "tipo": "Infraestructura", "descripción": "Daño en alumbrado público" }
+Ejemplo 2: { "tipo": "Ambiente", "descripción": "Acumulación de residuos en una zona comunitaria" }
